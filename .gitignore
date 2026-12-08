@@ -1,0 +1,33 @@
+# Data and patient information
+/data/
+*.csv
+*.csv.gz
+*.zip
+*.parquet
+*.xlsx
+*.xls
+*.db
+*.sqlite
+
+# Local environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.lnk
